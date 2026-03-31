@@ -1,0 +1,9 @@
+<h1>About page</h1>
+<p>My name is {{ name }}.</p>
+<p>My hobbies include:</p>
+<ul>
+    {% for hobby in hobbies %}
+        <li>{{ hobby }}</li>
+    {% endfor %}
+</ul>
+{% comment %}This is just a comment. It won't appear on the web page!{% endcomment %}
