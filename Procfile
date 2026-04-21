@@ -1,1 +1,0 @@
-web: gunicorn message_board_project.wsgi
