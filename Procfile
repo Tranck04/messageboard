@@ -1,1 +1,1 @@
-web: gunicorn django_project.wsgi
+web: gunicorn message_board_project.wsgi
