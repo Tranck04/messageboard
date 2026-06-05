@@ -19,6 +19,9 @@ class BlogTests(TestCase):
             author=cls.user,
         )
 
+    def setUp(self):
+        self.client.force_login(self.user)
+
     def test_post_model(self):
         self.assertEqual(self.post.title, "A good title")
         self.assertEqual(self.post.body, "Nice body content")
