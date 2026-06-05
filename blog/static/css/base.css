@@ -1,0 +1,68 @@
+body {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 18px;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 960px;
+  padding: 0 1rem;
+}
+
+header {
+  border-bottom: 1px solid #999;
+  display: flex;
+  margin-bottom: 2rem;
+}
+
+.nav-left {
+  margin-right: auto;
+}
+
+.nav-right {
+  display: flex;
+  padding-top: 2rem;
+}
+
+.auth-status {
+  align-items: center;
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.auth-status p {
+  margin: 0;
+}
+
+.auth-status button {
+  cursor: pointer;
+}
+
+h1 a {
+  color: red;
+  text-decoration: none;
+}
+
+.post-entry {
+  margin-bottom: 2rem;
+}
+
+.post-entry h2 {
+  margin: 0.5rem 0;
+}
+
+.post-entry h2 a,
+.post-entry h2 a:visited {
+  color: blue;
+  text-decoration: none;
+}
+
+.post-entry h2 a:hover {
+  color: red;
+}
+
+.post-entry p {
+  font-weight: 400;
+  margin: 0;
+}
